@@ -5,7 +5,7 @@ def main():
 
     while True:
         print('\n1. Add \n2. View  \n3. Search  \n4. Update \n5. Delete  \n6. Exit')
-        choice = input('Enter choice the No.(1-6): ').strip()
+        choice = input('Enter the choice No.(1-6): ').strip()
 
         if choice == '1':
             add_students(students)
