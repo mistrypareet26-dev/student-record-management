@@ -1,5 +1,11 @@
+# Virtual environment
+myenv/
 venv/
+.venv/
+
+# Python cache
 __pycache__/
-*.pyc
-students.json
-.ipynb_checkpoints/
+*.py[cod]
+
+# Environment variables
+.env
